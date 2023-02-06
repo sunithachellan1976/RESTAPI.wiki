@@ -7,9 +7,9 @@ The architectural style of REST helps in leveraging the lesser use of bandwidth 
 
 ![REST API](https://user-images.githubusercontent.com/122305341/217097610-72a7cfbd-71d6-4e2f-ad1e-cb7ec856d667.jpg)
 
-GET -Read from the database
+GET: Read from the database
 
-PUT: Updaet/Repace rows in the database
+PUT: Update/Replace rows in the database
 
 PATCH: Update/Modify rows in the database
 
